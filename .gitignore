@@ -14,5 +14,7 @@ frontend/.vite/
 
 backend/target/
 backend/.mvn/
+backend/*.out
+backend/*.err
 
 *.log
